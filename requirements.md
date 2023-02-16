@@ -1,8 +1,20 @@
 # Requirements List:
 
-Split up your Job Stories in clear technical requirements and create a full requirement list. Try to think mostly in technical requirements. It might be a good idea to 'split' up your requirements list and categorize your requirements based on the MoSCow method.
+Hieronder zie je een aantal requirements gebaseerd om de job story die ik heb gekozen. Deze heb ik op een **MoSCoW methode** geformuleerd
 
-- De gebruiker moet onderwerpen kunnen zoeken
-- De gebruiker moet kunnen zoeken naar bestaande/opgeloste problemen (om zijn/haar kennis te kunnen delen)
-- De gebruiker moet kunnen zoeken naar mensen of groepen (om contact te kunnen houden)
-- De gebruiker moet zoekresultaten kunnen opslaan
+**Must**
+- De gebruiker moet kunnen aangeven waar hij/zij geïnteresseerd is
+- De gebruiker moet een lijst te zien krijgen met gematchete personen
+- De gebruiker moet zijn/haar interesses moeten kunnen aanpassen
+
+**Should**
+- De gebruiker zou misschien een optie om een account aan te maken
+- De gebruiker zou kunnen zoeken naar mensen of groepen (om contact te kunnen houden)
+- De gebruiker zou zoekresultaten kunnen opslaan
+
+**Could**
+- De gebruiker kan misschien foto's uploaden van zijn trotse bezit
+- De gebruiker kan misschien chatten met een persoon of groep
+
+**Would**
+- /
