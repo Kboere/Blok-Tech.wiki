@@ -6,7 +6,7 @@ Autoliefhebbers houden van en hebben een sterk belang in auto's. Ze weten veel o
 
 ## Een typische voorbeeld van een autoliefhebber:
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c6e1b618-37bd-49b0-b1f6-bf7db96196a7/Untitled.png)
+![Untitled](wiki-images/garage.png)
 
 ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/d946c25a-a8c7-4573-980d-baabad4a592a/Untitled.png)
 
