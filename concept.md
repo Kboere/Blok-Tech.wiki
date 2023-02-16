@@ -1,13 +1,16 @@
 # Concept
+Hieronder ligt ik een aantal ideeën uit dat ik uiteindelijk zal verkleinen naar 1 specifieke feature/functie.
 
-Write about your ideas and concepts you have come up with for the matching application.
+## Ideeën:
+- Gematched worden met voetbalfanaten van een club
+- Gematched worden met eenzame ouderen voor sociale skills
+- Gematched worden met Travel buddies voor specifieke reistijden (trein, auto etc.)
+- Gematched worden met adoptie kinderen
+- Gematched worden met Autokenners
 
-- Did you look at other matching applications for ideas?
-- What features do other matching applications have?
+## General App idee:
+Ik wil een app gaan maken waarbij autofanaten zichzelf kunnen matchen met andere autofanaten om over auto gerelateerde onderwerpen te kunnen praten. (Forum matching?)
 
-Methods that can be used for research:
-* https://cmdmethods.nl/cards/library/benchmark-creation
-* https://cmdmethods.nl/cards/library/best-good-and-bad-practices
-* https://cmdmethods.nl/cards/library/competitive-analysis
-* https://cmdmethods.nl/cards/stepping-stones/concept
-* https://cmdmethods.nl/cards/workshop/ideation
+## Specifieke functie/feature:
+Een quiz-achtige functie om zo elkaar te vinden.
+
