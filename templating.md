@@ -21,7 +21,3 @@ En dankzij deze punten heb ik besloten hiermee te gaan werken. Ik vond het makke
 
 Tijdens de installatie heb ik op verschillende pagina's info gevonden.zo heb ik een [tutorial gedaan](https://levelup.gitconnected.com/render-dynamic-content-in-nodejs-using-templates-a58cae681148) over de set-up + een login systeem. Hier kwam ik goed mee uit de voeten en besloot dus om naar geen andere templating engine te gaan kijken
 
-
-
-
-* What additional features / plugins did you configure?
