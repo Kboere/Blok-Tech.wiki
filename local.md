@@ -1,4 +1,4 @@
-# Local Dev Environment
+# 👾 Local Dev Environment
 
 Ik heb al een aantal jaartjes ervaring met HTML & CSS door mijn vorige opleiding. hierdoor gebruikte ik altijd Brackets. Maar sinds het 2e jaar in deze opleiding ben ik overgestapt naar **Visual Studio Code**. Ik begin namelijk in te zine dat er met deze IDE veel meer mogelijk was en een beter support kreeg dan met Brackets.
 
