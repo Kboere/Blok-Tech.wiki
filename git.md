@@ -1,4 +1,4 @@
-# Version Control
+# 🖥️ Version Control
 
 ## Wat is versiebeheer?
 in het kort is versiebeheer het bijhouden van de verschillende fases van een document. Zo simpel ligt het natuurlijk niet maar in korte lijnen is dat het wel. Fouten kunnen snel gemaakt worden, je stuurt bijvoorbeeld de verkeerde code door, je merged per ongeluk een branch waardoor je hele website crashed of je verliest belangrijke informatie. Allemaal voorbeelden waarin het belagrijk is om een andere versie terug te kunnen zetten.
