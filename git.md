@@ -15,7 +15,10 @@ Via Github (een remote server) en de Terminal (MacOS) kun je documenten doorstur
 
 Door een repository lokaal te clonen kun je wijzigingen aanbrengen en deze vervolgen "pushen" naar de remote repository. Bij elke verandering maakt **Git** een nieuwe versie aan. Zo kun je fouten dus makkelijk terug draaien.
 
-![Git](https://github.com/Kboere/Blok-Tech/wiki-images/git.jpg)
+![git](https://github.com/Kboere/Blok-Tech/blob/main/wiki-images/git.png)
+
+## Mogelijk probleem met Git
+Tijdens het gebruiken van Git en de Terminal, heb je acces nodig om documenten naar Github te kunnen "pushen". Hiervoor kun je de SSH methode gebruiken of een Personal Acces Token. Ik koos voor de Personal Acces Token omdat deze bij mij meteen werkte en erna niet meer heb hoeven gebruiken. Wel zit er een **einddatum** aan de token. Hierna moet ik deze dus vervangen of verlengen om toekomstige veraderen te kunnen "pushen".
 
 ## Hoe schrijf je Commit berichten?
 Chris beams heeft een gitstrategie geschreven waarin hij de 7 vuistregels beschrijft die handig zijn bij het schrijven van een **commit message**. deze 7 vuistregels zijn: (c, 2021)
@@ -38,21 +41,3 @@ Voorbeelden van commit messages kunnen zijn:
 - Fetching Data
 
 
-
-
-
-Write about how you version control your application.
-
-* Do you use different branches for different features?
-* How do you write your commit messages?
-* When do you commit? 
-
-Additionally you can explain how you use GitHub.
-
-* Do you use the commandline and what commands do you typically use?
-* Do you use a GUI or the version control build into your code editor?
-
-Did you encouter any problems while setting up GitHub?
-
-* Are you using SSH or personal access token?
-* Did you have any merge conflicts or problems when merging?
