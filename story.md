@@ -1,4 +1,4 @@
-# Job Story
+# 💼 Job Story
 
 Hieronder zie je 5 job stories die ik bedacht heb voor mijn concept. uit deze job stories kies ik er 1 waar ik vervolgens mij verder op ga focussen dat goed bij mijn features/functies past.
 
