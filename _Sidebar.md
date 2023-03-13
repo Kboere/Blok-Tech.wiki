@@ -24,5 +24,4 @@
 
 ## Meta 
 * [🗣️ Feedback](https://github.com/Kboere/Blok-Tech/wiki/feedback)
-* [📈 Process](https://github.com/Kboere/Blok-Tech/wiki/process)
 * [📞 Resources](https://github.com/Kboere/Blok-Tech/wiki/resources)
