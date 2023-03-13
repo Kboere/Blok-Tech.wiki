@@ -1,8 +1,8 @@
-# Templating
+# 📄 Templating
 
 ## Welke "templating engine" heb ik gebruikt?
 
-Ik heb naar verschillende soort templating engines gekeken. denk bijvoorbeeld aan EJS, Handlebars, Pug etc. Via google zocht ik nara templating engines en vond [deze](https://colorlib.com/wp/top-templating-engines-for-javascript/) link. Hier kon ik vele templating engines zien en kon ik bekijken wat ik het handigst vond.
+Ik heb naar verschillende soort templating engines gekeken. denk bijvoorbeeld aan EJS, Handlebars, Pug etc. Via google zocht ik naar templating engines en vond deze link (Ivanovs (2023)). Hier kon ik vele templating engines zien en kon ik bekijken wat ik het handigst vond.
 
 In de les hadden we al een aantal voorbeelden gezien, en toen ik eenmaal wat verder onderzoek had gedaan kwam ik uit op EJS. 
 De voordelen van EJS zijn:
@@ -21,5 +21,5 @@ En dankzij deze punten heb ik besloten hiermee te gaan werken. Ik vond het makke
 
 Veel van deze features begrijp ik nu natuurlijk nog niet, maar omdat het er zoveel hefet zou dit in een later stadium heel handig kunnen zijn denk ik.
 
-Tijdens de installatie heb ik op verschillende pagina's info gevonden.zo heb ik een [tutorial gedaan](https://levelup.gitconnected.com/render-dynamic-content-in-nodejs-using-templates-a58cae681148) over de set-up + een login systeem. Hier kwam ik goed mee uit de voeten en besloot dus om naar geen andere templating engine te gaan kijken
+Tijdens de installatie heb ik op verschillende pagina's info gevonden. Zo heb ik een [tutorial gedaan](https://levelup.gitconnected.com/render-dynamic-content-in-nodejs-using-templates-a58cae681148) over de set-up + een login systeem. Hier kwam ik goed mee uit de voeten en besloot dus om naar geen andere templating engine te gaan kijken.
 
