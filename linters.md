@@ -1,4 +1,4 @@
-# 📎 Linters & formatters
+# 📎 Linters
 
 ## Wat zijn linters?
 Een linter is een tool om jou te helpen bij het opsporen cab errors en fouten in de code die je hebt geschreven. Welke fouten dit zijn, zijn bijvoorbeeld syntaxfouten, typefouten, variabelen die niet zijn gedeclareerd of niet gedefineerd of "Deprecated" functies die op een betere of mooiere manier geschreven kunnen worden. Deze bugs zijn makkelijk op te sporen doordat er precies wordt aangegeven op welke lijn de fout/error zit en welke oplossing ervoor kan zorgen dat deze fout/error voorkomen kan worden. 
