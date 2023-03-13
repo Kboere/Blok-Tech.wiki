@@ -1,4 +1,4 @@
-# Het Concept
+# 💡 Het Concept
 Hieronder ligt ik een aantal ideeën uit dat ik uiteindelijk zal verkleinen naar 1 specifieke feature/functie.
 
 ## Ideeën:
