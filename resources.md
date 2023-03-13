@@ -1,4 +1,4 @@
-# Resources
+# 📞 Resources
 
 Hieronder vind je de bronnen die ik he gebruikt voor het onderzoek binnen Blok tech. Deze heb ik APA-stijl geschreven
 
