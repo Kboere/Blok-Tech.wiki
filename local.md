@@ -1,6 +1,6 @@
 # Local Dev Environment
 
-Ik heb al een aantal jaartjes ervaring met HTML & CSS door mijn vorige opleiding. hierdoor gebruikte ik altijd ### brackets. Maar sinds het 2e jaar in deze opleiding ben ik overgestapt naar **Visual Studio Code**. Ik begin namelijk in te zine dat er met deze IDE veel meer mogelijk was en een beter support kreeg dan met Brackets.
+Ik heb al een aantal jaartjes ervaring met HTML & CSS door mijn vorige opleiding. hierdoor gebruikte ik altijd Brackets. Maar sinds het 2e jaar in deze opleiding ben ik overgestapt naar **Visual Studio Code**. Ik begin namelijk in te zine dat er met deze IDE veel meer mogelijk was en een beter support kreeg dan met Brackets.
 
 Veel aanpassingen heb ik niet gedaan in Visual Studio Code, natuurlijk zijn er wel de nodige extensions die mij helpen om het ij allemaal wat makkelijker te maken. Denk bijvoorbeeld aan een formatter zoals **Prettier** Of een Linter zoals **ES Lint**. Beide gebruik ik voor dit project veel. maar ook de extension voor Github & MongoDB om te kijken of er ongewenste veranderingen zijn en of mijn connectie met de database nog steeds bestaat
 
@@ -31,6 +31,14 @@ Hieronder een lijst met de geïnstalleerde extensions:
 
 Mijn terminal ziet er niet bijzonder anders uit dan normaal. ik vond namelijk het huidige thema fijn om mee te werken en heb hier dus niks aan hoeven te veranderen. Misschien op een later stadion dat ik nog wat aan kan passen, maar voor nu hoeft dat nog niet.
 
-* Did you tweak your settings.json in your code editor do enable / disable features?
-* Do you have any custom dotfiles?
-* Did you change your CLI (shell), change your prompt, create aliases?
+Commando's zul je veel gaan gebruiken als je gebruikt maakt van de Terminal. hieronder een tabel met handige commando's om snel nieuwe files te creëren er door heen te bladeren of verwijderen.
+
+| Commando | Betekenis |
+| --- | ----------- |
+| `pwd` | Print working directory, ofwel laat zien in welke folder je bezig bent |
+| `cd` | Change directory, ofwel verplaats naar een andere folder |
+| `ls` | List files and directories, ofwel Laat alle document en folder zien |
+| `touch` | Create new file, ofwel maak een nieuw document aan |
+| `mkdir` | Make directory, ofwel maak een nieuwe folder aan |
+| `rm` | Remove, ofwel verwijder een document |
+| `mv` | Move, ofwel verplaats een document of folder |
