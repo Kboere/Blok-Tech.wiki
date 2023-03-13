@@ -9,7 +9,8 @@
 ## Configuration
 * [🖥️ Version Control](https://github.com/Kboere/Blok-Tech/wiki/git)
 * [👾 Local Dev Environment](https://github.com/Kboere/Blok-Tech/wiki/local)
-* [📎 Linters and formatters](https://github.com/Kboere/Blok-Tech/wiki/linters-&-formatters)
+* [📎 Linters](https://github.com/Kboere/Blok-Tech/wiki/linters)
+* [ℹ️ Formatters](https://github.com/Kboere/Blok-Tech/wiki/Formatters)
 
 ## Server-side
 * [📄 Templating engine](https://github.com/Kboere/Blok-Tech/wiki/templating)
