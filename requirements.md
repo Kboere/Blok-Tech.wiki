@@ -1,4 +1,4 @@
-# Requirements List:
+# 🫡 Requirements List:
 
 Hieronder zie je een aantal requirements gebaseerd om de job story die ik heb gekozen. Deze heb ik op een **MoSCoW methode** geformuleerd
 
