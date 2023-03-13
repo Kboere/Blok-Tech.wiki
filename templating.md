@@ -23,3 +23,16 @@ Veel van deze features begrijp ik nu natuurlijk nog niet, maar omdat het er zove
 
 Tijdens de installatie heb ik op verschillende pagina's info gevonden. Zo heb ik een [tutorial gedaan](https://levelup.gitconnected.com/render-dynamic-content-in-nodejs-using-templates-a58cae681148) over de set-up + een login systeem. Hier kwam ik goed mee uit de voeten en besloot dus om naar geen andere templating engine te gaan kijken.
 
+## Handige tags voor EJS
+```
+<% 'Scriptlet'-tag, voor control-flow, geen uitvoer
+<%_ 'Whitespace Slurping' Scriptlet-tag, stript alle witruimte ervoor
+<%= Voert de waarde uit in de sjabloon (HTML-escaped)
+<%- Voert de niet-escape-waarde uit in de sjabloon
+<%# Commentaar-tag, geen uitvoering, geen uitvoer
+<%% Voert een letterlijke '<%' uit
+%> Gewoon eindigende tag
+-%> Trim-mode ('newline slurp') tag, trimt na nieuwe regel
+_%> 'Witruimte Door de eindtag te slurpen, wordt alle witruimte erna verwijderd
+```
+
