@@ -21,7 +21,7 @@ En dankzij deze punten heb ik besloten hiermee te gaan werken. Ik vond het makke
 
 Veel van deze features begrijp ik nu natuurlijk nog niet, maar omdat het er zoveel hefet zou dit in een later stadium heel handig kunnen zijn denk ik.
 
-Tijdens de installatie heb ik op verschillende pagina's info gevonden. Zo heb ik een [tutorial gedaan](https://levelup.gitconnected.com/render-dynamic-content-in-nodejs-using-templates-a58cae681148) over de set-up + een login systeem. Hier kwam ik goed mee uit de voeten en besloot dus om naar geen andere templating engine te gaan kijken.
+Tijdens de installatie heb ik op verschillende pagina's info gevonden. Zo heb ik een tutorial gedaan over de set-up + een login systeem. Hier kwam ik goed mee uit de voeten en besloot dus om naar geen andere templating engine te gaan kijken. (Chavan, 2022)
 
 ## Handige tags voor EJS
 ```
