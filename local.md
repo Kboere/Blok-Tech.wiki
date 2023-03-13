@@ -1,10 +1,30 @@
 # Local Dev Environment
 
-Ik heb al een aantal jaartjes ervaring met HTML & CSS door mijn vorige opleiding. hierdoor gebruikte ik altijd **brackets**. Maar sinds het 2e jaar in deze opleiding ben ik overgestapt naar **Visual Studio Code**. Ik begin namelijk in te zine dat er met deze IDE veel meer mogelijk was en een beter support kreeg dan met Brackets.
+Ik heb al een aantal jaartjes ervaring met HTML & CSS door mijn vorige opleiding. hierdoor gebruikte ik altijd ### brackets. Maar sinds het 2e jaar in deze opleiding ben ik overgestapt naar **Visual Studio Code**. Ik begin namelijk in te zine dat er met deze IDE veel meer mogelijk was en een beter support kreeg dan met Brackets.
 
-Veel aanpassingen heb ik niet gedaan in Visual Studio Code, natuurlijk zijn er wel de nodige exstensions die mij helpen om het ij allemaal wat makkelijker te maken. Denk bijvoorbeeld aan een formatter zoals **Prettier** Of een Linter zoals **ES Lint**. Beide gebruik ik voor dir project veel. maar ook de extension voor Github & MongoDB om te kijken of er ongewenste veranderingen zijn en of mijn connectie met de database nog steeds bestaat
+Veel aanpassingen heb ik niet gedaan in Visual Studio Code, natuurlijk zijn er wel de nodige extensions die mij helpen om het ij allemaal wat makkelijker te maken. Denk bijvoorbeeld aan een formatter zoals **Prettier** Of een Linter zoals **ES Lint**. Beide gebruik ik voor dit project veel. maar ook de extension voor Github & MongoDB om te kijken of er ongewenste veranderingen zijn en of mijn connectie met de database nog steeds bestaat
 
 Een nog onbekende maar hele interessante die we tijdens de les hebben ontdekt is **Github Copilot**. Deze heb ik nu meerdere keren gebruikt en merk dat het veel sneller gaat omdat er door middel van AI voor jouw wordt bedacht wat er moet komen te staan. Super slim!
+
+Hieronder een lijst met de geïnstalleerde extensions:
+** - Color Highlight**
+
+** - Github Copilot**
+
+** - GitHub Pull Requests and Issues**
+
+** - HTML Boilerplate**
+
+** - HTML Snippets**
+
+** - Live Server**
+
+** - MongoDB for VS Code**
+
+** - Prettier**
+
+** - ES Lint**
+
 
 ## Terminal
 
