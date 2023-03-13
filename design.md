@@ -1,7 +1,25 @@
-# Design
+# 🧑🏻‍🎨 Design
 
-Think about the look and feel of your application. Create a moodboard, a brand tile, pick colors, pick typography etc. Look for inspiration online on pinterest or design websites.
+## Gekozen stijl
+voor mijn concept ben ik voor een simpele & rustig stijl gegaan. Hieronder zie je 2 afbeeldingen waarvan mij uiteindelijk concept er een beetje op gaat lijken. Het kan wat afwijken aangezien ik mij meer ga focussen op de back-end kant.
 
-Methods that can be used for research:
-* https://cmdmethods.nl/cards/stepping-stones/mood-board
-* http://styletil.es
+
+
+
+## De kleuren die ik gebruik in mijn concept.
+
+```
+:root {
+  --bgClr: f2f2f2;
+  --darkBlue: #010a43;
+  --lightGreen: #a7e9af;
+  --whiteClr: #fff;
+  --blackClr: #000;
+  --lightBlue: rgba(0, 64, 128, 0.2);
+  --intenseBlue: #46b3e6;
+  --btnHoverClr: #444e83;
+  --btnClr: #5f6caf;
+  --darkGrey: #4b4b4b;
+}
+```
+
