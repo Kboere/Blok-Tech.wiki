@@ -18,6 +18,25 @@ Door een repository lokaal te clonen kun je wijzigingen aanbrengen en deze vervo
 ![Git](https://github.com/Kboere/Blok-Tech/wiki-images/git.jpg)
 
 ## Hoe schrijf je Commit berichten?
+Chris beams heeft een gitstrategie geschreven waarin hij de 7 vuistregels beschrijft die handig zijn bij het schrijven van een **commit message**. deze 7 vuistregels zijn: (c, 2021)
+
+1. Scheid het onderwerp van de body met een witregel
+2. Beperk de onderwerpregel to 50 tekens
+3. Begin de onderwerpregel met een hoofdletter
+4. Beëindig de onderwerpregel nooit met een punt
+5. Gebruik de gebiedende wijs in de onderwerpregel
+6. Maak de body niet langer dan 72 tekens
+7. Gebruik de body om uit te leggen wat en waarom in plaats van hoe
+
+## Hoe ga ik commit berichten schrijven?
+Alle vuistregels die Chris omschrijft zijn erg handig en wil deze dus ook gaan gebruiken. Wel geloof ik dat het schrijven van een body om meer uitleg te geven in mijn geval nog niet nodig is, ik werk in mijn eentje aan het project en begrijp daarom mijn pushes goed waaneer ik deze zo schrijf zoals Chris in zijn gitstrategie aangeeft.
+
+Voorbeelden van commit messages kunnen zijn:
+- Added feature
+- Added events
+- Added images in /folder/image.png
+- Fetching Data
+
 
 
 
