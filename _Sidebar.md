@@ -10,7 +10,6 @@
 * [🖥️ Version Control](https://github.com/Kboere/Blok-Tech/wiki/git)
 * [👾 Local Dev Environment](https://github.com/Kboere/Blok-Tech/wiki/local)
 * [📎 Linters and Standards](https://github.com/Kboere/Blok-Tech/wiki/linters)
-* [🕹️ Deployment](https://github.com/Kboere/Blok-Tech/wiki/deployment)
 
 ## Server-side
 * [📄 Templating engine](https://github.com/Kboere/Blok-Tech/wiki/templating)
