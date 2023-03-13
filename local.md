@@ -7,23 +7,23 @@ Veel aanpassingen heb ik niet gedaan in Visual Studio Code, natuurlijk zijn er w
 Een nog onbekende maar hele interessante die we tijdens de les hebben ontdekt is **Github Copilot**. Deze heb ik nu meerdere keren gebruikt en merk dat het veel sneller gaat omdat er door middel van AI voor jouw wordt bedacht wat er moet komen te staan. Super slim!
 
 Hieronder een lijst met de geïnstalleerde extensions:
-** - Color Highlight**
+**Color Highlight**
 
-** - Github Copilot**
+**Github Copilot**
 
-** - GitHub Pull Requests and Issues**
+**GitHub Pull Requests and Issues**
 
-** - HTML Boilerplate**
+**HTML Boilerplate**
 
-** - HTML Snippets**
+**HTML Snippets**
 
-** - Live Server**
+**Live Server**
 
-** - MongoDB for VS Code**
+**MongoDB for VS Code**
 
-** - Prettier**
+**Prettier**
 
-** - ES Lint**
+**ES Lint**
 
 
 ## Terminal
