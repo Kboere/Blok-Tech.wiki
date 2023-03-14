@@ -1,4 +1,4 @@
-# Client-side Component
+# 🎮 Client-side Component
 
 Explain how your client-side progressive enhancement works. 
 
