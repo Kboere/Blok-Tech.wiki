@@ -20,7 +20,7 @@ Hieronder zie je een aantal requirements gebaseerd om de job story die ik heb ge
 **Would**
 - De gebruiker wil foto's kunnen plaatsen op zijn/haar accoount om met andere te delen
 
-## Gekozen requiremnets
+## Gekozen requirements
 
 ik ga mij bezig houden met de **must requirements**. Deze zijn:
 - De gebruiker moet kunnen aangeven waar hij/zij geïnteresseerd is
