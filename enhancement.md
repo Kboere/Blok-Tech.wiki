@@ -8,7 +8,7 @@ hieronder zie je 2 voorbeelden van progressive enhancement. Hie rkun je dus goed
 
 Taart voorbeeld            |  Werking
 :-------------------------:|:-------------------------:
-![taart](https://github.com/Kboere/Blok-Tech/blob/main/wiki-images/eh1.gif)  |  ![css](https://github.com/Kboere/Blok-Tech/blob/main/wiki-images/eh2.png)
+![taart](https://github.com/Kboere/Blok-Tech/blob/main/wiki-images/eh1.png)  |  ![css](https://github.com/Kboere/Blok-Tech/blob/main/wiki-images/eh2.png)
 
 ## Welke feature(s) heb ik progressive enhanced gemaakt?
 In mijn project maak ik gebruik van een formulier. in 'plain' html ziet dat er natuurlijk niet, kijk maar naar hieronder:
