@@ -14,7 +14,7 @@ Er zijn best wel wat linters met elk hun eigen handige of onhandige functies. JS
 
 - ESLint: Misschien wel de meest wereldwijd gebruikte linter en een uiterst configureerbare linter die ook JSX ondersteunt en scripts automatisch kan opmaken zodat deze overeenkomen met de opmaakstijl van jouw voorkeur.
 
-### welke linter ga ik gebruiken?
+### Welke linter ga ik gebruiken?
 Tijdens het onderzoeken naar een linter kwam ik er al snel achter dat er veel documentatie te vinden was over ESLint. En omdat ik gebruik maak van VS Code en zag dat ESLintmeer werd gedownload dan de andere 2, waarbij JSHint ook nog een niet meer werd ondersteunt, was de keuze snel gemaakt.
 
 **Voordelen van ESLint**
