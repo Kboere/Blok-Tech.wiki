@@ -18,9 +18,8 @@
 * [📊 Database structure](https://github.com/Kboere/Blok-Tech/wiki/database)
 
 ## Client-side
-* [🛴 Progressive Enhancement](https://github.com/Kboere/Blok-Tech/wiki/enhancement)
+* [🛴 Progressive Enhancement & Client-side Component](https://github.com/Kboere/Blok-Tech/wiki/enhancement)
 * [🕸️ API's research](https://github.com/Kboere/Blok-Tech/wiki/api)
-* [🎮 Client-side Component](https://github.com/Kboere/Blok-Tech/wiki/component)
 
 ## Meta 
 * [🗣️ Feedback](https://github.com/Kboere/Blok-Tech/wiki/feedback)
