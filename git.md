@@ -38,6 +38,6 @@ Voorbeelden van commit messages kunnen zijn:
 - Added feature
 - Added events
 - Added images in /folder/image.png
-- Fetching Data
+- Fetching Data from .....
 
 
