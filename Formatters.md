@@ -9,7 +9,7 @@ En formatter let op veel punten. Vaak zijn het standaard punten die in de progra
 ## Welke formatter gebruik ik?
 Prettier is een van de meest voorkomende formatter die er wordt gebruikt. Het handige aan deze formatter is dat het meerdere talen kan formateren en kun je een aantal opties aanpassen om jouw stijl te creëren. Kijk maar naar het voorbeeld hieronder, wat is fijner om te lezen?
 
-```
+```javascript
 function HelloWorld({greeting = "hello", greeted = '"World"', silent = false, onMouseOver,}) {
 
   if(!greeting){return null};
