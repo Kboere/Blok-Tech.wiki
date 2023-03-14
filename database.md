@@ -52,8 +52,10 @@ In de documentatie van MongoDB kun je vele verschillen parameters vinden waardoo
 
 ## Hoe ziet de data er in de database uit?
 In de "forms" collection zie je deze gegevens binnen komen:
-![form collection](https://github.com/Kboere/Blok-Tech/blob/main/wiki-images/formcol.jpg)
+
+![form collection](https://github.com/Kboere/Blok-Tech/blob/main/wiki-images/formcol.png)
 
 
 In de "events" collection zie je deze gegevens binnen komen:
-![event collection](https://github.com/Kboere/Blok-Tech/blob/main/wiki-images/formcol.jpg)
+
+![event collection](https://github.com/Kboere/Blok-Tech/blob/main/wiki-images/eventscol.png)
