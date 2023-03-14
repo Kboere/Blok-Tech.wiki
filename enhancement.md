@@ -1,4 +1,4 @@
-# 🛴 Progressive Enhancement
+# 🛴 Progressive Enhancement & client-side component
 
 ## Wat is progressive enhancement?
 Progressive enhancement is een principe binnen webontwikkeling dat er voor zorgt dat websites en webapplicaties die moderne technologieën gebruiken, toch zullen werken in browsers waarin deze functies niet worden ondersteund (Wat is Progressive enhancement? - Online Marketing Agency, 2021).
